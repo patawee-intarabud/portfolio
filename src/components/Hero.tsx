@@ -82,7 +82,7 @@ export function Hero() {
       <div className="pointer-events-none absolute -right-32 -top-32 h-[28rem] w-[28rem] rounded-full bg-slateblue/25 blur-3xl" aria-hidden />
       {ENABLE_HERO_VIDEO && <HeroVideo />}
 
-      <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-5 pb-28 pt-8 sm:px-8 sm:pt-20 lg:grid-cols-[1.35fr_1fr] lg:gap-14 lg:pb-32">
+      <div className="relative mx-auto grid max-w-6xl items-center gap-10 px-5 pb-28 pt-8 sm:px-8 sm:pt-20 lg:grid-cols-[minmax(0,1fr)_280px] lg:gap-10 xl:grid-cols-[minmax(0,1fr)_340px] lg:pb-32">
         <div className="anim-fade-up">
           <p className="mb-4 text-sm font-medium tracking-wide text-blue-200">{t.hero.eyebrow}</p>
           <h1 id="overview-title" className="text-4xl font-bold leading-tight tracking-tight sm:text-5xl">
@@ -92,7 +92,7 @@ export function Hero() {
             <Txt value={secondaryName} />
             {lang === 'th' && <span className="text-blue-200"> · {t.hero.nickname}</span>}
           </p>
-          <p className="mt-4 max-w-xl text-base leading-relaxed text-blue-50 sm:mt-6 sm:text-lg">{t.hero.tagline}</p>
+          <p className={`mt-4 max-w-3xl text-base leading-relaxed text-blue-50 sm:mt-6 ${lang === 'th' ? 'sm:text-lg lg:text-base xl:text-lg' : 'lg:text-[15px] xl:text-base'}`}>{t.hero.tagline}</p>
           {/* หลักฐานสำคัญ 3 ข้อ */}
           <ul aria-label={t.hero.proofTitle} className="mt-4 grid max-w-2xl gap-2 sm:mt-6 sm:grid-cols-3 sm:gap-2.5">
             {t.hero.proofs.map((p) => (

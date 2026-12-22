@@ -32,6 +32,8 @@
     font-family: var(--font-sans);
     font-size: 16px;
     line-height: 1.55;
+    /* เกลี่ยความยาวบรรทัดให้เท่ากัน ไม่ให้เหลือคำเดียวตกบรรทัดท้าย (สืบทอดไปทุกข้อความ) */
+    text-wrap: balance;
   }
   html[lang='th'] body {
     font-family: var(--font-thai);
@@ -48,6 +50,13 @@
   }
   button {
     cursor: pointer;
+  }
+}
+
+/* มือถือ: ส่วนบนสุดให้ข้อความเต็มกรอบ ไม่เกลี่ยบรรทัด (จอ 640px ขึ้นไปไม่เปลี่ยน) */
+@media (width < 40rem) {
+  #overview p {
+    text-wrap: wrap;
   }
 }
 

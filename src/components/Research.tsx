@@ -4,8 +4,11 @@ import { gapPct, samples, type StockSample } from '../data/stocks';
 import { useI18n } from '../i18n';
 import { FILES, WHALEGROWUP_URL } from '../config';
 import { asset, cx, isRealValue } from '../lib/utils';
+import { tidyDeep } from '../lib/typography';
 import { Lightbox } from './Lightbox';
 import { Section, SectionHeader } from './ui';
+
+const cards = tidyDeep(samples);
 
 const fmt = (n: number, d = 2) => n.toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
 
@@ -169,7 +172,7 @@ export function Research() {
             <span className="text-xs text-muted">{t.research.sampleHint}</span>
           </div>
           <div className="grid gap-5 md:grid-cols-2">
-            {samples.map((s) => (
+            {cards.map((s) => (
               <SampleCard key={s.ticker} s={s} />
             ))}
           </div>

@@ -1,11 +1,12 @@
 import { createContext, useContext, useEffect, useMemo, useState, type ReactNode } from 'react';
 import th from './th.json';
 import en from './en.json';
+import { tidyDeep } from '../lib/typography';
 
 export type Lang = 'th' | 'en';
 export type Dict = typeof th;
 
-const dictionaries: Record<Lang, Dict> = { th, en };
+const dictionaries: Record<Lang, Dict> = { th: tidyDeep(th), en: tidyDeep(en) };
 const STORAGE_KEY = 'portfolio-lang';
 
 function initialLang(): Lang {

@@ -78,7 +78,7 @@ export function Navbar() {
       </a>
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 sm:px-8" aria-label="Main">
         <a href="#overview" className="flex items-baseline gap-2 font-semibold text-navy" onClick={() => setOpen(false)}>
-          <span className="text-lg tracking-tight">{PROFILE.logoName}</span>
+          <span className="whitespace-nowrap text-lg tracking-tight">{PROFILE.logoName}</span>
           <span className="hidden text-line min-[360px]:inline" aria-hidden>
             |
           </span>
