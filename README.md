@@ -19,7 +19,7 @@
 │   ├── config.ts        # ★ ชื่อ อีเมล ลิงก์ GPA path ไฟล์ ภาพ WhaleGrowUp และสวิตช์วิดีโอ
 │   ├── data/
 │   │   ├── projects.ts  # ★ โครงผลงาน (หมวด สถานะ เครื่องมือ รูป)
-│   │   ├── stocks.ts    # ★ ข้อมูลหุ้นตัวอย่าง ดัชนี ปฏิทิน (Static Snapshot)
+│   │   ├── stocks.ts    # ★ ข้อมูลหุ้นตัวอย่าง 2 ตัว (Static Snapshot)
 │   │   └── education.ts # รายวิชา
 │   ├── i18n/
 │   │   ├── th.json      # ★ ข้อความภาษาไทยทั้งเว็บ รวมเนื้อหาผลงาน
@@ -48,62 +48,11 @@ npm run preview    # ดูเว็บจริงที่ build แล้ว 
 > **กติกา Placeholder:** ค่าใดที่ขึ้นต้นด้วย `[` และจบด้วย `]` (เช่น `[ใส่ข้อมูลจริง]`) ระบบจะถือเป็นช่องที่ยังไม่ได้เติม
 > ตอน `npm run dev` จะเห็นเป็นป้ายสีเหลือง ส่วนตอน build ขึ้นเว็บจริงจะถูกซ่อน
 
-## คู่มือ Deploy ขึ้น GitHub Pages (ทำครั้งแรกครั้งเดียว)
+## แก้เว็บแล้วขึ้นจริง
 
-**1. ให้สิทธิ์ `gh` push ไฟล์ workflow ได้**
+รัน `git add .`, `git commit -m "..."` และ `git push` ระบบจะ deploy ให้อัตโนมัติภายใน 1–2 นาที
 
-```powershell
-gh auth refresh -h github.com -s workflow
-```
-
-**2. สร้าง git repo ในเครื่องแล้ว commit**
-
-```powershell
-git init -b main
-```
-
-```powershell
-git add .
-```
-
-```powershell
-git commit -m "Initial portfolio site"
-```
-
-**3. สร้าง repo สาธารณะชื่อ `portfolio` บน GitHub แล้ว push**
-
-```powershell
-gh repo create patawee-intarabud/portfolio --public --source . --remote origin --push
-```
-
-**4. เปิด GitHub Pages ให้ใช้ GitHub Actions**
-
-```powershell
-gh api -X POST repos/patawee-intarabud/portfolio/pages -f build_type=workflow
-```
-
-ถ้าจะทำผ่านหน้าเว็บ: Repo → **Settings** → **Pages** → **Build and deployment** → **Source** เลือก **GitHub Actions**
-
-**5. สั่ง deploy รอบแรก** (เพราะรอบที่ push ไปตอนข้อ 3 Pages ยังไม่เปิด)
-
-```powershell
-gh workflow run deploy.yml
-```
-
-```powershell
-gh run watch
-```
-
-เสร็จแล้วเปิดเว็บที่ `https://patawee-intarabud.github.io/portfolio/`
-
-**ครั้งถัดไป:** แก้ไฟล์แล้วรัน `git add .`, `git commit -m "..."` และ `git push` ระบบจะ deploy ให้อัตโนมัติภายใน 1–2 นาที
-
-### เปลี่ยนชื่อ Repo ภายหลัง
-
-- `deploy.yml` ตั้ง `BASE_PATH` ตามชื่อ repo ให้อัตโนมัติ ไม่ต้องแก้
-- ถ้าจะรัน `npm run dev` / `preview` ในเครื่องให้ตรงกับชื่อใหม่ ให้แก้ค่าเริ่มต้นใน `vite.config.ts`
-- แก้ URL ใน `og:url` และ `og:image` ใน `index.html` ให้ตรงกับชื่อใหม่
-- ถ้าใช้ repo ชื่อ `patawee-intarabud.github.io` (เว็บอยู่ที่โดเมนหลัก) ให้แก้ `BASE_PATH` ใน `deploy.yml` เป็น `/`
+ถ้าเปลี่ยนชื่อ repo: แก้ `base` ใน `vite.config.ts` และ `og:url`, `og:image` ใน `index.html` (ส่วน `deploy.yml` ตามชื่อ repo เอง)
 
 ## เพิ่มผลงานใหม่
 

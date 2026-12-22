@@ -31,6 +31,8 @@ export function Lightbox({ images, index, onClose, onIndex }: { images: string[]
   const pointers = useRef(new Map<number, { x: number; y: number }>());
   const gesture = useRef<{ dist: number; view: View; mid: { x: number; y: number } } | null>(null);
   const moved = useRef(false);
+  // เริ่มกดที่พื้นหลังหรือบนรูป: ต้องจำตั้งแต่ pointerdown เพราะ setPointerCapture ทำให้ click มี target เป็นฉากหลังเสมอ
+  const onBackdrop = useRef(false);
 
   // เปลี่ยนภาพ = กลับมาพอดีจอ
   useEffect(() => setView(FIT), [index]);
@@ -88,6 +90,7 @@ export function Lightbox({ images, index, onClose, onIndex }: { images: string[]
   }, [index, images.length, onIndex, zoomTo]);
 
   const onPointerDown = (e: React.PointerEvent) => {
+    onBackdrop.current = e.target === e.currentTarget;
     (e.currentTarget as HTMLElement).setPointerCapture(e.pointerId);
     pointers.current.set(e.pointerId, { x: e.clientX, y: e.clientY });
     moved.current = false;
@@ -129,7 +132,7 @@ export function Lightbox({ images, index, onClose, onIndex }: { images: string[]
   };
 
   const zoomed = view.s > 1.001;
-  const btn = 'rounded-full bg-white/10 p-2 text-white transition hover:bg-white/20 disabled:opacity-40 disabled:hover:bg-white/10';
+  const btn = 'rounded-full bg-white/10 p-2 text-white transition hover:bg-white/20 aria-disabled:opacity-40 aria-disabled:hover:bg-white/10';
 
   return createPortal(
     <div
@@ -150,9 +153,9 @@ export function Lightbox({ images, index, onClose, onIndex }: { images: string[]
         onPointerCancel={onPointerUp}
         onDoubleClick={onDoubleClick}
         onDragStart={(e) => e.preventDefault()}
-        onClick={(e) => {
+        onClick={() => {
           // คลิกพื้นหลังเปล่าตอนยังไม่ซูม = ปิด
-          if (e.target === e.currentTarget && !zoomed && !moved.current) onClose();
+          if (onBackdrop.current && !zoomed && !moved.current) onClose();
         }}
       >
         <div
@@ -176,16 +179,16 @@ export function Lightbox({ images, index, onClose, onIndex }: { images: string[]
       </button>
 
       <div className="absolute left-4 top-4 flex items-center gap-1.5">
-        <button type="button" onClick={() => zoomTo(viewRef.current.s / STEP)} disabled={!zoomed} aria-label={t.story.zoomOut} className={btn}>
+        <button type="button" onClick={() => zoomTo(viewRef.current.s / STEP)} aria-disabled={!zoomed} aria-label={t.story.zoomOut} className={btn}>
           <ZoomOut className="h-5 w-5" />
         </button>
         <span className="num min-w-[3.5rem] text-center text-sm text-white/80" aria-live="polite">
           {Math.round(view.s * 100)}%
         </span>
-        <button type="button" onClick={() => zoomTo(viewRef.current.s * STEP)} disabled={view.s >= MAX} aria-label={t.story.zoomIn} className={btn}>
+        <button type="button" onClick={() => zoomTo(viewRef.current.s * STEP)} aria-disabled={view.s >= MAX} aria-label={t.story.zoomIn} className={btn}>
           <ZoomIn className="h-5 w-5" />
         </button>
-        <button type="button" onClick={() => setView(FIT)} disabled={!zoomed} aria-label={t.story.zoomReset} className={btn}>
+        <button type="button" onClick={() => setView(FIT)} aria-disabled={!zoomed} aria-label={t.story.zoomReset} className={btn}>
           <Maximize2 className="h-5 w-5" />
         </button>
       </div>

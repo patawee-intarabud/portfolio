@@ -72,11 +72,11 @@ export const samples: StockSample[] = [
     },
     bull: {
       th: ['Citi ปรับเป้าเป็น $400 และ Evercore ให้เป้า $380 (14–16 ธ.ค. 2026)'],
-      en: ['Citi raised its target to $400 and Evercore set $380 (Dec 14–16, 2026)'],
+      en: ['Citi raised its target to $400 and Evercore set $380 (14–16 Dec 2026)'],
     },
     bear: {
       th: ['มีนักวิเคราะห์ให้ขาย 6 ราย มากที่สุดในกลุ่มหุ้นเทคใหญ่ เช่น Barclays (เป้า $261)', 'มูลค่าหุ้นสูง และต้นทุนหน่วยความจำที่เพิ่มขึ้นอาจกดกำไร'],
-      en: ['Six analysts rate it a sell, the most among big tech, including Barclays ($261 target)', 'A rich valuation and rising memory costs may squeeze margins'],
+      en: ['Six analysts, including Barclays ($261 target), rate it a sell, the most among big tech', 'A rich valuation and rising memory costs may squeeze margins'],
     },
   },
 ];

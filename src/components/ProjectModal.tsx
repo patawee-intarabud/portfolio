@@ -111,14 +111,14 @@ export function ProjectModal({
             {isRealValue(project.coverImage) ? (
               gallery.length > 0 ? (
                 <button type="button" onClick={() => setLightbox(Math.max(0, gallery.indexOf(project.coverImage!)))} aria-label={`${t.story.enlarge} 1`} className="group block h-full w-full">
-                  <ImageWithFallback eager sources={[project.coverImage]} alt="" className="h-full w-full object-contain" fallback={<MiniDashboardHeader project={project} compact />} />
+                  <ImageWithFallback key={project.id} eager sources={[project.coverImage]} alt="" className="h-full w-full object-contain" fallback={<MiniDashboardHeader project={project} compact />} />
                   <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full bg-white/95 px-3 py-1.5 text-xs font-semibold text-navy shadow transition group-hover:bg-white">
                     <ZoomIn className="h-4 w-4" aria-hidden />
                     {t.story.enlarge}
                   </span>
                 </button>
               ) : (
-                <ImageWithFallback eager sources={[project.coverImage]} alt="" className="h-full w-full object-contain" fallback={<MiniDashboardHeader project={project} compact />} />
+                <ImageWithFallback key={project.id} eager sources={[project.coverImage]} alt="" className="h-full w-full object-contain" fallback={<MiniDashboardHeader project={project} compact />} />
               )
             ) : (
               <MiniDashboardHeader project={project} compact />

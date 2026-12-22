@@ -222,7 +222,7 @@
       "takeaway": "Practice reading real company filings (10-K, 10-Q, 8-K, Form 4), separating facts from allegations and writing proposals that can actually be implemented. Useful for company analysis, ESG and compliance work."
     },
     "betagro": {
-      "title": "Betagro AgBiz Case Competition 2027 — Team “Grow Kasetakorn” (โกรเษตรกร)",
+      "title": "Betagro AgBiz Case Competition 2027 — Team “Grow Kasetakorn” (โก⁠ร⁠เษ⁠ต⁠ร⁠กร)",
       "tagline": "An agri-food business case competition run by Betagro with AEA KU (Faculty of Economics, Kasetsart University)",
       "period": "Jan–Feb 2027",
       "highlight": {
@@ -230,7 +230,7 @@
         "label": "Betagro case competition (in preparation)"
       },
       "facts": [
-        "Team lead · registered · 4-person team “Grow Kasetakorn” (โกรเษตรกร)",
+        "Team lead · registered · 4-person team “Grow Kasetakorn” (โก⁠ร⁠เษ⁠ต⁠ร⁠กร)",
         "Round 1 case released 6 Jan 2027 · final pitch 10 Feb 2027 · total competition prizes over THB 40,000"
       ],
       "context": "AgBiz Case Competition 2027, run by Betagro with AEA KU, is open to undergraduate teams of 3–5 from any university. Teams build a strategy plan for an agri-food business brief, with two selection rounds before the final pitch.",
@@ -268,7 +268,7 @@
         "Linked 6 information-system modules (purchasing, production, warehouse, transport, orders, customer service) to the blockchain, with smart contracts such as opening the milk intake valve only after lab tests pass, alerting when a reefer truck exceeds 6°C for over 10 minutes, and automatic PO = goods receipt = invoice matching"
       ],
       "outcome": "Completed: a 10-chapter in-depth group report covering the whole supply chain, plus a blockchain business case for farm-to-shelf traceability (Nov 2026).",
-      "takeaway": "Showed how each supply-chain decision, such as transport or warehousing, affects cost and customer service. A foundation for cost analysis, operations and procurement work.",
+      "takeaway": "Showed me how each supply-chain decision, such as transport or warehousing, affects cost and customer service. A foundation for cost analysis, operations and procurement work.",
       "metrics": [
         {
           "value": "< 5 sec",
@@ -398,7 +398,7 @@
         "Scores are saved automatically by part and by topic; topics below 70% are flagged with the reason, how to improve and a memory tip",
         "5 real users took 28 attempts during the exam period, 29 Nov–4 Dec 2026"
       ],
-      "context": "In the final-exam week the year group had 4 exams in one week (30 Nov–4 Dec 2026). Classmates collected summaries from many places, had nowhere to practice in the real exam format, and did not know which chapters they were missing. I built one shared site where they could read summaries, practice, and see their own results in one place without tracking scores by hand.",
+      "context": "During finals, our year group had 4 exams in one week (30 Nov–4 Dec 2026). Classmates collected summaries from many places, had nowhere to practice in the real exam format, and did not know which chapters they were missing. I built one shared site where they could read summaries, practice, and see their own results in one place without tracking scores by hand.",
       "role": "Defined the problem and ran the site myself (personal project): set the features, prepared summaries and questions from each subject's slides, checked correctness and looked after users. AI (Claude) wrote the code to my specifications.",
       "process": [
         "Collected content from slides, exam guidelines and summaries for each subject, then organized it into chapter summaries, per-chapter sets, full-subject practice and mock exams in the real format, e.g. Logistics: 20 multiple-choice + written ABC / EOQ / ROP calculations in 90 minutes",

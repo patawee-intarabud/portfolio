@@ -4,7 +4,7 @@ import { useI18n } from '../i18n';
 import { cx } from '../lib/utils';
 import { ProjectCard } from './ProjectCard';
 import { ProjectModal } from './ProjectModal';
-import { Section, SectionHeader, categoryIcon } from './ui';
+import { HideOnError, Section, SectionHeader, categoryIcon } from './ui';
 
 type Filter = 'all' | CategoryId;
 
@@ -20,7 +20,7 @@ export function Projects() {
 
   return (
     <Section id="projects" tone="white" className="pt-20 sm:pt-24">
-      <SectionHeader id="projects" title={t.projects.title} subtitle={t.projects.subtitle} aside={<Suspense fallback={<div className="h-[230px] w-full rounded-2xl border border-line bg-surface lg:w-[380px]" />}><CategoryChart /></Suspense>} />
+      <SectionHeader id="projects" title={t.projects.title} subtitle={t.projects.subtitle} aside={<HideOnError><Suspense fallback={<div className="h-[230px] w-full rounded-2xl border border-line bg-surface lg:w-[380px]" />}><CategoryChart /></Suspense></HideOnError>} />
 
       <div role="group" aria-label={t.projects.filterLabel} className="no-print scrollbar-thin -mx-5 mb-8 flex gap-2 overflow-x-auto px-5 pb-1 sm:mx-0 sm:flex-wrap sm:px-0">
         {filters.map((f) => {

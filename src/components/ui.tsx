@@ -1,4 +1,4 @@
-import { useEffect, useRef, useState, type ReactNode } from 'react';
+import { Component, useEffect, useRef, useState, type ReactNode } from 'react';
 import { Briefcase, ChartLine, Leaf, Sparkles, CircleCheck, Clock, type LucideIcon } from 'lucide-react';
 import type { CategoryId, Status } from '../data/projects';
 import { useI18n } from '../i18n';
@@ -10,6 +10,17 @@ export const categoryIcon: Record<CategoryId, LucideIcon> = {
   esg: Leaf,
   ai: Sparkles,
 };
+
+/** ส่วนเสริมที่โหลดพลาด (เช่นไฟล์กราฟ) ให้หายไปเฉพาะส่วนนั้น ไม่ใช่ทั้งเว็บกลายเป็นหน้าขาว */
+export class HideOnError extends Component<{ children: ReactNode }, { failed: boolean }> {
+  state = { failed: false };
+  static getDerivedStateFromError() {
+    return { failed: true };
+  }
+  render() {
+    return this.state.failed ? null : this.props.children;
+  }
+}
 
 /** ค่อยๆ แสดงเนื้อหาเมื่อเลื่อนมาถึง (ไม่มี IntersectionObserver = แสดงทันที) */
 export function Reveal({ children, className }: { children: ReactNode; className?: string }) {
