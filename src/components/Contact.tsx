@@ -88,7 +88,7 @@ export function Contact() {
         <div className="mx-auto flex max-w-6xl flex-col gap-3 px-5 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between sm:pl-8 sm:pr-20 xl:pr-8">
           <div>
             <p className="font-semibold text-navy">
-              © 2026 {lang === 'th' ? `${PROFILE.nameTh} · ${PROFILE.logoName}` : PROFILE.nameEn}
+              © {lang === 'th' ? 2569 : 2026} {lang === 'th' ? `${PROFILE.nameTh} · ${PROFILE.logoName}` : PROFILE.nameEn}
             </p>
             <p className="mt-1">{t.footer.note}</p>
             <p className="mt-1 text-xs">{t.footer.updated}</p>

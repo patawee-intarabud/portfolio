@@ -45,15 +45,15 @@ export const samples: StockSample[] = [
     aboveEma200: false,
     trend: { th: 'ใต้ EMA 200 ($313.64) · ขาลง', en: 'Below EMA 200 ($313.64) · downtrend' },
     read: {
-      th: ['เป้าเฉลี่ยสูงกว่าราคาปิดราว 40% และนักวิเคราะห์ 54 จาก 62 สำนักแนะนำซื้อ', 'แต่ราคายังอยู่ใต้เส้น EMA 200 แนวโน้มหลักยังเป็นขาลง'],
-      en: ['The mean target is about 40% above the close, and 54 of 62 analysts rate it a buy', 'Yet the price is still below its EMA 200, so the main trend is down'],
+      th: ['เป้าเฉลี่ย (จากนักวิเคราะห์ 15 คน) สูงกว่าราคาปิดราว 40% ส่วนคำแนะนำ 54 จาก 62 สำนักให้ซื้อ', 'แต่ราคายังอยู่ใต้เส้น EMA 200 แนวโน้มหลักยังเป็นขาลง'],
+      en: ['The mean target (15 analysts) is about 40% above the close; separately, 54 of 62 firms rate it a buy', 'Yet the price is still below its EMA 200, so the main trend is down'],
     },
     bull: {
       th: ['Wells Fargo ปรับเป้าเป็น $375 จากความต้องการ Cloud และโครงสร้างพื้นฐาน AI', 'Gemini agent ขยายไปช่วยผู้ใช้ซื้อของและติดตามราคา เป็นช่องทางรายได้ใหม่'],
       en: ['Wells Fargo raised its target to $375 on Cloud and AI-infrastructure demand', 'The Gemini agent is moving into shopping and price tracking, a new revenue avenue'],
     },
     bear: {
-      th: ['Piper Sandler มองว่า Search เสี่ยงถูก AI ดิสรัปต์ คาดรายได้ Search ปี 2027 โตเพียง 1%', 'งบลงทุน AI ที่สูงกดดันกระแสเงินสด'],
+      th: ['Piper Sandler มองว่า Search เสี่ยงถูก AI ดิสรัปต์ คาดรายได้ Search ปี 2570 โตเพียง 1%', 'งบลงทุน AI ที่สูงกดดันกระแสเงินสด'],
       en: ['Piper Sandler sees AI disrupting Search and expects 2027 Search revenue growth of only 1%', 'Heavy AI spending weighs on free cash flow'],
     },
   },
@@ -71,7 +71,7 @@ export const samples: StockSample[] = [
       en: ['The mean target is only about 4% above the close, even though the consensus is still “buy” (44 analysts)', 'The price holds above its EMA 200, so the main trend is up'],
     },
     bull: {
-      th: ['Citi ปรับเป้าเป็น $400 และ Evercore ให้เป้า $380 (14–16 ธ.ค. 2026)'],
+      th: ['Citi ปรับเป้าเป็น $400 และ Evercore ให้เป้า $380 (14–16 ธ.ค. 2569)'],
       en: ['Citi raised its target to $400 and Evercore set $380 (14–16 Dec 2026)'],
     },
     bear: {

@@ -79,10 +79,10 @@ export function Navbar() {
       <nav className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-4 px-5 sm:px-8" aria-label="Main">
         <a href="#overview" className="flex items-baseline gap-2 font-semibold text-navy" onClick={() => setOpen(false)}>
           <span className="text-lg tracking-tight">{PROFILE.logoName}</span>
-          <span className="text-line" aria-hidden>
+          <span className="hidden text-line min-[360px]:inline" aria-hidden>
             |
           </span>
-          <span className="text-sm font-medium text-muted">Portfolio</span>
+          <span className="hidden text-sm font-medium text-muted min-[360px]:inline">Portfolio</span>
         </a>
 
         <ul className="hidden items-center gap-1 lg:flex">

@@ -137,7 +137,7 @@
       "process": [
         "Set the scope: all 503 S&P 500 stocks plus the whole NASDAQ market, 3,700+ in total, with a company-size filter",
         "Designed pages around real tasks: market overview, index charts, sectors, top movers, news, an SEC filing radar and a calendar",
-        "Defined the rules for the AI to code, such as trend (uptrend when price is above the SMA50 and SMA200), support/resistance from turning points, and strengths/weaknesses from financials",
+        "Defined the rules for the AI to code, such as trend (uptrend when price is above the SMA50 and the SMA50 is above the SMA200; chart lines use EMA), support/resistance from turning points, and strengths/weaknesses from financials",
         "Set up automatic updates: a full refresh every morning after the US close plus several intraday price runs",
         "Used it daily and kept refining it on desktop and mobile"
       ],
@@ -258,7 +258,7 @@
         "Extended into a 4-checkpoint blockchain traceability system from farm to retail"
       ],
       "context": "For Logistics and Supply Chain Management, the team invented a simulated company, ProLife, a ready-to-drink protein beverage maker, and designed its operations from raw-material sourcing through to online sales. The work continued into a business case on applying blockchain to the supply chain.",
-      "role": "Team lead, team of 7: wrote the overview analysis",
+      "role": "Team lead, team of 7: owned the overview analysis and helped the team with other sections",
       "process": [
         "Chapters 1–2: company profile, 3 products (Clear Whey Isolate, Lactose-Free Milk, Zero Sugar Lean, 35 g protein each) and cost per gram of protein to find a price advantage",
         "Chapters 3–5: raw-material purchasing, suppliers, production process and packaging",
@@ -318,7 +318,7 @@
       "process": [
         "Brand analysis: value proposition, the core Gen Z target aged 18–25, strengths and limits",
         "Scored PESTEL for Vietnam, Malaysia and the Philippines (3.77 / 3.57 / 3.38) and Five Forces (3.03 / 2.67 / 2.29)",
-        "Combined them in a 50:50 Market Attractiveness Matrix (3.40 / 3.12 / 2.84) and chose Vietnam",
+        "Combined them in a 50:50 Market Attractiveness Matrix (3.40 / 3.12 / 2.835) and chose Vietnam",
         "Product and price: picked a launch range, used penetration pricing against rivals such as MINISO and KKV, and modeled price escalation from Thailand to Vietnam plus currency risk",
         "Channels and communication: a one-month TikTok campaign with a VND 75 million budget (about THB 98,000) using TikTok Ads and micro-influencers, with one-month campaign KPIs such as reach ≥ 500,000 and conversion ≥ 3% (the overall TikTok target for the first three months of the market entry is reach ≥ 800,000)"
       ],
@@ -592,7 +592,7 @@
         "role": "Front-of-house and general assistant (school breaks and holidays)",
         "org": "A relative’s restaurant with 15–20 tables",
         "period": "2021–2026",
-        "desc": "Prioritized tasks during rush hours, logged orders to cut mistakes, counted ingredients and drinks, and moved the service point away from an unsuitable area based on customer feedback"
+        "desc": "Prioritized tasks during rush hours, logged orders to cut mistakes, counted ingredients and drinks, and moved customer seating away from an unsuitable area based on customer feedback"
       }
     ],
     "skillsTitle": "Skills Matrix",
