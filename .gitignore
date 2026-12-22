@@ -1,0 +1,10 @@
+node_modules
+dist
+*.local
+.DS_Store
+Thumbs.db
+.env
+.env.*
+*.tsbuildinfo
+.claude/
+docs/review-sources/

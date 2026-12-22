@@ -1,0 +1,659 @@
+{
+  "meta": {
+    "title": "Patawee Intarabud | Portfolio, BBA Student at Mahidol University"
+  },
+  "nav": {
+    "overview": "Overview",
+    "projects": "Projects",
+    "research": "WhaleGrowUp",
+    "experience": "Experience & Education",
+    "contact": "Contact",
+    "resume": "Resume",
+    "switchLang": "Switch language to Thai",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "skip": "Skip to main content"
+  },
+  "hero": {
+    "eyebrow": "Portfolio · BBA Year 3 · Mahidol University",
+    "nickname": "Auto",
+    "tagline": "A third-year business student who builds things: a US stock-analysis system that refreshes itself every trading morning, a team of AI agents for daily work, and a 7-person team I led on a course case study of taking Moshi Moshi to Vietnam.",
+    "seeking": "Seeking an internship for June–July 2027",
+    "ctaPrimary": "View projects",
+    "ctaSecondary": "Download Resume",
+    "videoPause": "Pause background video",
+    "videoPlay": "Play background video",
+    "photoAlt": "Profile photo of Patawee Intarabud",
+    "proofTitle": "Proof points",
+    "proofs": [
+      {
+        "value": "GPA 3.79",
+        "label": "Out of 4.00, Year 3 at Mahidol University"
+      },
+      {
+        "value": "AI agent team",
+        "label": "Built with Claude Code and SKILL.md files, used for real work every day"
+      },
+      {
+        "value": "Stock analysis system",
+        "label": "US prices, charts, financials and news on one page, refreshed every morning"
+      }
+    ],
+    "ctaEmail": "Email me"
+  },
+  "kpi": {
+    "projects": {
+      "label": "Selected projects",
+      "note": "Business analysis · Team projects · AI"
+    },
+    "edu": {
+      "value": "BBA Y3",
+      "label": "Mahidol University",
+      "note": "Kanchanaburi Campus"
+    },
+    "gpa": {
+      "label": "Cumulative GPA",
+      "note": "Out of 4.00"
+    },
+    "service": {
+      "value": "200+",
+      "label": "Customer-service hours",
+      "note": "Part-time retail & restaurant shifts"
+    }
+  },
+  "projects": {
+    "title": "Selected Work",
+    "subtitle": "Open any card for the full story: the problem, my role, what I did step by step, the result, and the skills that transfer to the job.",
+    "filterLabel": "Filter by category",
+    "all": "All",
+    "categories": {
+      "business": "Business Analysis & Strategy",
+      "investment": "Data & Investment",
+      "esg": "CSR & Business Ethics",
+      "ai": "AI & Digital Tools"
+    },
+    "status": {
+      "done": "Completed",
+      "inProgress": "In progress"
+    },
+    "viewStory": "View details",
+    "count": "projects",
+    "chartTitle": "Projects by category",
+    "chartCaption": "Count of projects on this page, split by status",
+    "empty": "No projects in this category yet",
+    "featured": "Featured",
+    "categoriesShort": {
+      "business": "Business",
+      "investment": "Data/Invest",
+      "esg": "CSR/Ethics",
+      "ai": "AI"
+    }
+  },
+  "story": {
+    "steps": {
+      "context": "Context & Problem",
+      "role": "My role",
+      "process": "What I did, step by step",
+      "tools": "Tools & Tech",
+      "outcome": "Outcome / Current Milestone",
+      "takeaway": "Skills that transfer to the job"
+    },
+    "gallery": "Gallery",
+    "prev": "Previous project",
+    "next": "Next project",
+    "close": "Close",
+    "enlarge": "Enlarge image",
+    "zoomIn": "Zoom in",
+    "zoomOut": "Zoom out",
+    "zoomReset": "Fit to screen",
+    "zoomHint": "Scroll or pinch to zoom · double-click to magnify · drag to pan",
+    "imageOf": "Image",
+    "frameworks": "Frameworks",
+    "glance": "At a glance",
+    "glanceRole": "My role",
+    "glanceResult": "Result",
+    "metrics": "Results in numbers",
+    "challenges": "Problems and how I solved them",
+    "problem": "Problem",
+    "fix": "Solution",
+    "estimate": "Projected figures in the case study"
+  },
+  "projectItems": {
+    "whalegrowup": {
+      "title": "WhaleGrowUp: US Stock Tracker",
+      "tagline": "A personal US-stock tracking and analysis site that I designed end to end, with AI (Claude Code) writing the code",
+      "period": "Oct 2026 – Present",
+      "highlight": {
+        "value": "In real use",
+        "label": "3,700+ US stocks in one site, designed by me, coded with AI"
+      },
+      "facts": [
+        "Covers 3,700+ S&P 500 and NASDAQ stocks, with NYSE and international markets to browse too, refreshed automatically every trading day (the sample screenshot filters to market cap $2B and up, so it shows 1,980)",
+        "Pulls data from 5 sources: TradingView, Yahoo Finance, SEC EDGAR, Nasdaq and Wikipedia",
+        "Improved through 25+ versions and tested on desktop and mobile"
+      ],
+      "context": "Checking one US stock meant opening several sites for price, charts, analyst views, SEC filings and earnings dates. I set out to put all of it in one site, readable in Thai and updated on its own every day.",
+      "role": "Project owner (solo): I defined the problem, designed what each page shows, reviewed every feature and asked for fixes until it worked in daily use, with Claude Code writing the code.",
+      "process": [
+        "Set the scope: all 503 S&P 500 stocks plus the whole NASDAQ market, 3,700+ in total, with a company-size filter",
+        "Designed pages around real tasks: market overview, index charts, sectors, top movers, news, an SEC filing radar and a calendar",
+        "Defined the rules for the AI to code, such as trend (uptrend when price is above the SMA50 and SMA200), support/resistance from turning points, and strengths/weaknesses from financials",
+        "Set up automatic updates: a full refresh every morning after the US close plus several intraday price runs",
+        "Used it daily and kept refining it on desktop and mobile"
+      ],
+      "outcome": "In real use since the first version, and still evolving: I use it to read support/resistance, price charts and news when deciding where to enter a position. It has candlestick charts with EMA lines (3 presets), a support/resistance table showing how many times price has touched each level, analyst ratings and targets, SEC filing alerts and an economic/earnings calendar (see real screenshots in the WhaleGrowUp section below).",
+      "takeaway": "Turning needs into a spec clear enough for someone else (here, AI) to build, then accepting the work feature by feature. This maps directly to working with IT teams, building dashboards from several data sources, and market data analysis."
+    },
+    "news-pipeline": {
+      "title": "Automated AI News Briefing",
+      "tagline": "AI finds and summarizes economic and company news every morning and saves it to Google Drive on its own",
+      "period": "Oct 2026 – Present",
+      "highlight": {
+        "value": "09:00",
+        "label": "automated macro news briefing every morning"
+      },
+      "facts": [
+        "Covers selected individual stocks plus macro news",
+        "Delivered as Markdown every morning around 09:00 (ICT); each item has a summary, impact and source"
+      ],
+      "context": "There is too much economic and company news to read every day, so the AI summarizes it in the same structure daily to support analysis without reading every source.",
+      "role": "Designed the system and wrote the prompts that scheduled AI agents run (personal project)",
+      "process": [
+        "Chose reliable sources, such as SEC filings, business news outlets and company investor-relations news",
+        "Wrote instructions so every item has the same 2 parts: a summary and an impact section that separates who benefits from who loses, naming the companies involved",
+        "Gave every item 4 tags (date, importance, source, verification status) so important news can be picked out quickly",
+        "Scheduled it to run every morning around 09:00 and save a dated Markdown file (macro-YYYY-MM-DD.md) to Google Drive",
+        "Used the news alongside stock data in WhaleGrowUp"
+      ],
+      "outcome": "In daily use: a summary file every day and a dated archive that can be searched later.",
+      "takeaway": "The same pattern as a team daily brief or market update: pull from reliable sources, summarize in one structure and file it so others can find it.",
+      "metrics": [
+        {
+          "value": "09:00",
+          "label": "a fresh news summary file every morning"
+        },
+        {
+          "value": "4",
+          "label": "tags per item: date, importance, source, verification"
+        },
+        {
+          "value": "2 sides",
+          "label": "impact split into winners and losers"
+        },
+        {
+          "value": "1 file/day",
+          "label": "archive searchable by date"
+        }
+      ],
+      "challenges": [
+        {
+          "problem": "There is too much news across too many sources to read every day",
+          "fix": "The AI summarizes in one structure daily and tags importance, so the key items are read first"
+        },
+        {
+          "problem": "AI summaries can be inaccurate, or the reports themselves may conflict",
+          "fix": "Every item must cite its source and verification status, and the summary flags any conflicting details"
+        }
+      ]
+    },
+    "rklb-ethics": {
+      "title": "Rocket Lab (RKLB): Business Ethics, Two Individual Papers",
+      "tagline": "Two individual business-ethics papers using Rocket Lab, a Nasdaq-listed space company, as the case, grounded in its SEC filings",
+      "period": "Oct–Nov 2026",
+      "highlight": {
+        "value": "4Ps + ESG",
+        "label": "ethics analysis of a real listed company from its SEC filings (solo)"
+      },
+      "facts": [
+        "Two individual assignments · Business Ethics",
+        "Paper 1: 22-page take-home (Oct) · Paper 2: 4Ps ethics report with video presentation (Nov)",
+        "Built on SEC filings (10-K, 10-Q, 8-K) with APA citations"
+      ],
+      "context": "Both papers required a real company, so I chose Rocket Lab: space has tangible ethical issues such as safety, space debris, communities near launch sites and dual-use technology, and the company files with the SEC so claims can be checked.",
+      "role": "Individual work on both papers: research, analysis, writing and the video presentation.",
+      "process": [
+        "Paper 1 (take-home, Oct): analyzed the business from the 10-K annual report, identified business problems and stakeholders, and designed a CSR project that creates shared value",
+        "Paper 2 (Nov): summarized the business numbers, such as revenue of USD 702.2 million in the first nine months of 2026 and a USD 3,573 million backlog",
+        "Analyzed ethical issues across the marketing mix (4Ps) and governance, assessed with Carroll’s four-level CSR pyramid",
+        "Proposed 6 actions mapped to the 4Ps and ESG, such as an externally assured sustainability report and a standing forum with the community near the launch site",
+        "Produced a video presentation of the findings"
+      ],
+      "outcome": "Both papers completed. Key finding: the company clearly meets its economic and legal responsibilities, but its ethical level still rests more on its own explanations than on external verification.",
+      "takeaway": "Practice reading real company filings (10-K, 10-Q, 8-K, Form 4), separating facts from allegations and writing proposals that can actually be implemented. Useful for company analysis, ESG and compliance work."
+    },
+    "betagro": {
+      "title": "Betagro AgBiz Case Competition 2027 — Team “Grow Kasetakorn” (โกรเษตรกร)",
+      "tagline": "An agri-food business case competition run by Betagro with AEA KU (Faculty of Economics, Kasetsart University)",
+      "period": "Jan–Feb 2027",
+      "highlight": {
+        "value": "Team lead",
+        "label": "Betagro case competition (in preparation)"
+      },
+      "facts": [
+        "Team lead · registered · 4-person team “Grow Kasetakorn” (โกรเษตรกร)",
+        "Round 1 case released 6 Jan 2027 · final pitch 10 Feb 2027 · total competition prizes over THB 40,000"
+      ],
+      "context": "AgBiz Case Competition 2027, run by Betagro with AEA KU, is open to undergraduate teams of 3–5 from any university. Teams build a strategy plan for an agri-food business brief, with two selection rounds before the final pitch.",
+      "role": "Team lead, team of 4",
+      "process": [
+        "Form the team and build agri-food industry knowledge",
+        "Await the competition brief",
+        "Analyze the brief and develop the strategy",
+        "Prepare the pitch"
+      ],
+      "outcome": "In progress: awaiting the round 1 case (6 Jan 2027).",
+      "takeaway": "Leading a team on a deadline and turning agri-food industry data into practical strategy (to be updated once the brief is out)."
+    },
+    "prolife-logistics": {
+      "title": "ProLife: Logistics & Supply Chain Report (Simulated Company)",
+      "tagline": "A 10-chapter group report designing the supply chain of a team-invented company, extended into a blockchain business case",
+      "period": "Sep–Nov 2026",
+      "highlight": {
+        "value": "10 chapters",
+        "label": "logistics and supply-chain report, written as team lead (team of 7)"
+      },
+      "facts": [
+        "Team lead · team of 7 · 10-chapter in-depth report",
+        "ProLife is a simulated company the team invented: 3 ready-to-drink protein drinks (35 g protein)",
+        "Extended into a 4-checkpoint blockchain traceability system from farm to retail"
+      ],
+      "context": "For Logistics and Supply Chain Management, the team invented a simulated company, ProLife, a ready-to-drink protein beverage maker, and designed its operations from raw-material sourcing through to online sales. The work continued into a business case on applying blockchain to the supply chain.",
+      "role": "Team lead, team of 7: wrote the overview analysis",
+      "process": [
+        "Chapters 1–2: company profile, 3 products (Clear Whey Isolate, Lactose-Free Milk, Zero Sugar Lean, 35 g protein each) and cost per gram of protein to find a price advantage",
+        "Chapters 3–5: raw-material purchasing, suppliers, production process and packaging",
+        "Chapters 6–7: transport, distribution centers and warehousing, with an assumptions register",
+        "Chapters 8–10: customer service, logistics information systems and e-commerce channels",
+        "Extended into a blockchain business case (Hyperledger Fabric) with 4 checkpoints: dairy co-op → factory → cold-chain trucks → 7-Eleven and Tops, so every party sees the same data",
+        "Linked 6 information-system modules (purchasing, production, warehouse, transport, orders, customer service) to the blockchain, with smart contracts such as opening the milk intake valve only after lab tests pass, alerting when a reefer truck exceeds 6°C for over 10 minutes, and automatic PO = goods receipt = invoice matching"
+      ],
+      "outcome": "Completed: a 10-chapter in-depth group report covering the whole supply chain, plus a blockchain business case for farm-to-shelf traceability (Nov 2026).",
+      "takeaway": "Showed how each supply-chain decision, such as transport or warehousing, affects cost and customer service. A foundation for cost analysis, operations and procurement work.",
+      "metrics": [
+        {
+          "value": "< 5 sec",
+          "label": "for a customer to scan the bottle QR and see its history"
+        },
+        {
+          "value": "> 80%",
+          "label": "smaller recall scope (lot-level recalls)"
+        },
+        {
+          "value": "฿1.319",
+          "label": "logistics cost per bottle (phase 2)"
+        },
+        {
+          "value": "< 1%",
+          "label": "goods damaged in transit"
+        }
+      ],
+      "metricsNote": "These are projected figures in a case study for a fictional company, not results from real operations.",
+      "challenges": [
+        {
+          "problem": "The old setup only had IoT on trucks: it knew where trucks were, but not milk quality at the farm or sterilization temperature, and each company kept separate records, which caused disputes",
+          "fix": "Designed one shared, tamper-proof ledger that records all 4 checkpoints along the chain"
+        },
+        {
+          "problem": "Blockchain records cannot be edited, so a wrong entry at the start stays wrong forever",
+          "fix": "Cross-check truck temperature sensors against goods-receipt records at the DC, and require a digital signature from everyone who writes data"
+        }
+      ]
+    },
+    "moshi-moshi": {
+      "title": "Moshi Moshi: Course Case Study on Taking a Thai Brand to Vietnam",
+      "tagline": "Two group case-study reports for a global marketing course (not done for the real company): brand analysis, choosing one market from three countries, and a marketing plan for Vietnam",
+      "period": "Oct–Dec 2026",
+      "highlight": {
+        "value": "Top score",
+        "label": "in class on both reports (led a team of 7)"
+      },
+      "facts": [
+        "Team lead · team of 7 · International Business & Global Marketing",
+        "Highest score in the class on both reports (23.5/25 and 23/25)",
+        "Compared 3 countries with PESTEL + Five Forces: Vietnam scored highest at 3.40/5",
+        "Vietnam plan: prices 14.4–20.8% above Thailand yet below rivals · 3 stores in Ho Chi Minh City + 3 online platforms"
+      ],
+      "context": "Moshi Moshi is a Thai value lifestyle retailer with 22,000+ products and 2025 revenue of THB 3,682.74 million (+17.7%). This is a course case study: the student team played the consultant role and did not work for the real company. The brief was to judge whether the brand was ready to go abroad, choose the best market and plan the marketing for it.",
+      "role": "Team lead, team of 7: ran meetings, split work by analysis topic, tracked progress and edited members’ sections before compiling the report.",
+      "process": [
+        "Brand analysis: value proposition, the core Gen Z target aged 18–25, strengths and limits",
+        "Scored PESTEL for Vietnam, Malaysia and the Philippines (3.77 / 3.57 / 3.38) and Five Forces (3.03 / 2.67 / 2.29)",
+        "Combined them in a 50:50 Market Attractiveness Matrix (3.40 / 3.12 / 2.84) and chose Vietnam",
+        "Product and price: picked a launch range, used penetration pricing against rivals such as MINISO and KKV, and modeled price escalation from Thailand to Vietnam plus currency risk",
+        "Channels and communication: a one-month TikTok campaign with a VND 75 million budget (about THB 98,000) using TikTok Ads and micro-influencers, with one-month campaign KPIs such as reach ≥ 500,000 and conversion ≥ 3% (the overall TikTok target for the first three months of the market entry is reach ≥ 800,000)"
+      ],
+      "outcome": "Completed with the top score in class on both reports: (1) brand analysis and market selection, (2) a full Vietnam marketing plan covering product, price, place and promotion, plus an infographic and summary slides.",
+      "takeaway": "Useful in any business analysis role: weighted scoring to choose between options (markets, suppliers, locations) and plans with a clear budget and KPIs. Leading the team built skills in splitting work, tracking it and owning the quality of the final output."
+    },
+    "csr-ounirak": {
+      "title": "CSR Project “Caring from Carers”",
+      "tagline": "A business-ethics course CSR project helping a special-education center in Kanchanaburi with internet access, equipment and activity space",
+      "period": "Aug–Nov 2026",
+      "highlight": {
+        "value": "฿52,430",
+        "label": "raised by our team for the special-education center"
+      },
+      "facts": [
+        "Student team of 13 · 54 participants (30 children with special needs)",
+        "Raised THB 52,430 + in-kind support from 9 sponsors (about THB 10,521)",
+        "Evaluation met all 4 target indicators",
+        "Installed a 4G LTE router with a one-year SIM and sourced CCTV and a water filter"
+      ],
+      "context": "The Business Ethics course asked teams to run a real CSR project. We chose the Kanchanaburi Special Education Center, Tha Maka unit, which looks after 30 children with special needs, and surveyed what it lacked before designing anything.",
+      "role": "Member of a team of 13: researched and installed the 4G LTE router myself, secured support from the LOBO brand (Globo Foods Ltd.), handled venue and food, and wrote the evaluation section of the project report.",
+      "process": [
+        "Visited the center and found 5 real problems: no perimeter fence, no CCTV, undrinkable well water with no filter, torn vinyl flooring, and one toilet for 20–30 children",
+        "Planned with a PDCA cycle: Plan 6 Aug–12 Sep · Do 13 Sep–5 Nov · Check on event day 5 Nov · Act 6–18 Nov 2026",
+        "Raised THB 52,430.15 from donors, students, shops and private companies, plus in-kind donations from 9 sponsors valued at THB 10,521",
+        "Researched, chose and installed a 4G LTE router with a yearly SIM myself so the center could use online learning media, and sourced CCTV, a water filter and fencing materials",
+        "Painted a color-path activity floor for movement practice and ran 3 activities (Eyes-Ears-Nose-Mouth · Shape Hunt · Magic Path) on 5 Nov 2026",
+        "Evaluated against 4 KPIs (child development, emotional well-being, environment, resources) using both numbers and observation/interviews"
+      ],
+      "outcome": "Completed (Aug–Nov 2026): raised THB 52,430.15, which went to equipment, renovation and a THB 17,777 scholarship donated to the center; the center now has internet via a 4G router with a yearly SIM, and all 4 KPIs were met.",
+      "takeaway": "Directly useful for project and corporate-event work: assess needs before acting, approach private-sector sponsors, manage things on the ground, and measure impact with both numbers and qualitative feedback.",
+      "metrics": [
+        {
+          "value": "฿52,430",
+          "label": "cash raised (฿62,951 including in-kind donations)"
+        },
+        {
+          "value": "54",
+          "label": "participants on event day (30 children with special needs)"
+        },
+        {
+          "value": "100%",
+          "label": "children showing positive emotions (target ≥ 80%)"
+        },
+        {
+          "value": "4/4",
+          "label": "KPIs achieved"
+        }
+      ],
+      "challenges": [
+        {
+          "problem": "We missed sending the formal request letter in time, and the center had a scholarship event on the original date",
+          "fix": "Moved the event back one week and re-planned the team schedule; lesson learned: confirm paperwork early"
+        },
+        {
+          "problem": "On the day, the children lost focus and the session became hard to manage",
+          "fix": "Agreed with the teachers to cut from 4 activities to 3 and let the children rest in a quiet room"
+        },
+        {
+          "problem": "Some work, such as laying vinyl flooring and anything needing structural changes, required skilled tradespeople",
+          "fix": "Adjusted the plan on site and handed over the materials (fence, toilet, vinyl) for the center to install and maintain long term"
+        }
+      ]
+    },
+    "exam-coach": {
+      "title": "Exam Coach: A Study-Sharing and Exam Practice Site for Classmates",
+      "tagline": "A shared site for final-exam prep: summaries, memory tips and practice questions with answers, automatic score tracking, and a view of which topics each person misses so they can review where it counts",
+      "period": "Nov–Dec 2026",
+      "highlight": {
+        "value": "Know the gaps first",
+        "label": "a site classmates really used that shows each person what to review"
+      },
+      "facts": [
+        "Question bank for 3 subjects (English, Inter Global Marketing, Logistics), each question with an answer and explanation",
+        "Chapter summaries and memory tips, per-chapter practice, full-subject practice, and timed mock exams in the real exam format",
+        "Scores are saved automatically by part and by topic; topics below 70% are flagged with the reason, how to improve and a memory tip",
+        "5 real users took 28 attempts during the exam period, 29 Nov–4 Dec 2026"
+      ],
+      "context": "In the final-exam week the year group had 4 exams in one week (30 Nov–4 Dec 2026). Classmates collected summaries from many places, had nowhere to practice in the real exam format, and did not know which chapters they were missing. I built one shared site where they could read summaries, practice, and see their own results in one place without tracking scores by hand.",
+      "role": "Defined the problem and ran the site myself (personal project): set the features, prepared summaries and questions from each subject's slides, checked correctness and looked after users. AI (Claude) wrote the code to my specifications.",
+      "process": [
+        "Collected content from slides, exam guidelines and summaries for each subject, then organized it into chapter summaries, per-chapter sets, full-subject practice and mock exams in the real format, e.g. Logistics: 20 multiple-choice + written ABC / EOQ / ROP calculations in 90 minutes",
+        "Tagged every question with a topic so the system can compute the percentage correct per topic, and prepared a memory tip for each topic",
+        "Designed 2 modes: practice (answer and reasoning shown right away, untimed) and real exam (timed, no feedback until submission, all answers shown afterwards), with an option to shuffle choices so positions can't be memorized",
+        "Built automatic score tracking: sign in with a Claude account, enter a name and 4-digit PIN, and every submission is saved; if online saving is unavailable it saves on the device and offers a backup code to move devices",
+        "Built a personal dashboard: exam schedule and announcements, attempts, average of the last 5, a progress chart against a 70% target, and topics to review from the last 8 attempts",
+        "Built a post-exam results page: score by part, weak topics, why they were missed, how to improve, memory tips, a button to redo only the wrong questions, and a button to copy weak topics for Gemini to generate extra practice",
+        "Added a leaderboard, a who-is-using page, and an admin page for the owner (user overview, edit announcements and schedule, receive wrong-answer reports)",
+        "Opened a suggestion box for classmates and kept improving it, e.g. light/dark theme, quiet background music and mobile layout"
+      ],
+      "metrics": [
+        {
+          "value": "3 subjects",
+          "label": "Question bank with explained answers"
+        },
+        {
+          "value": "< 70%",
+          "label": "Threshold that flags a topic for review"
+        },
+        {
+          "value": "5 users",
+          "label": "Real users during the exam period"
+        },
+        {
+          "value": "28 attempts",
+          "label": "Total attempts (29 Nov–4 Dec 2026)"
+        }
+      ],
+      "challenges": [
+        {
+          "problem": "Classmates saw only a total score and did not know which chapter to study more",
+          "fix": "Computed the percentage correct per topic from the last 8 attempts (used only for the topics-to-review list, separate from the 5-attempt average on the dashboard) and showed topics under 70% with the reason and a memory tip on the home and results pages"
+        },
+        {
+          "problem": "Some questions or answers might be wrong",
+          "fix": "Added a report-wrong-answer button on every question that goes straight to the admin page for checking and fixing, plus a general suggestion box"
+        },
+        {
+          "problem": "Repeating only the wrong questions would inflate the average",
+          "fix": "Kept redo rounds out of the main statistics and the progress chart"
+        },
+        {
+          "problem": "Written answers typed differently (units, symbols) even when the number was right",
+          "fix": "Numeric answers are checked by value rather than formatting, with a small tolerance"
+        },
+        {
+          "problem": "Some classmates opened the site view-only and could not save scores online",
+          "fix": "Automatically saved on the device instead, with a backup code to move devices and a message explaining how to get access"
+        }
+      ],
+      "outcome": "Used for real in the final-exam period, 29 Nov–4 Dec 2026: 5 users took 28 attempts, and each could see their own scores and topics to improve without tracking them by hand. Screenshots in this project other than the dashboard are mock-ups built with sample data, not real users' data. The dashboard shows a single user account (the \"16 attempts\" in the image is that account only, not the 28-attempt total).",
+      "takeaway": "Directly relevant to work: start from a real user's problem, build a tool others can use on their own, measure with data, put rules in place so numbers don't mislead, and keep a channel for users to report problems for follow-up."
+    },
+    "skill-suite": {
+      "title": "AI Workflow: AI Agents & Standard Instructions",
+      "tagline": "Task-specific AI agents plus reusable standard instructions, so research, summaries and reviews come out consistent",
+      "period": "Oct 2026 – Present",
+      "highlight": {
+        "value": "Do → Check → Deliver",
+        "label": "repeat work turned into a system, with separate AI doers and checkers"
+      },
+      "facts": [
+        "AI agents with clear jobs, such as company research, news summaries, report drafting, idea capture and checking summaries against the source",
+        "Tools: Claude Code, Gemini (Antigravity), NotebookLM and Google Workspace"
+      ],
+      "context": "Repeat tasks like company research, news summaries or report writing took time to prompt from scratch and gave different results each time, so I wrote the steps down as standards for the AI to follow.",
+      "role": "Designed and maintain it myself (personal project): the job of each agent, the inputs it needs and the output format.",
+      "process": [
+        "Split recurring work into agents by job: single-stock deep dive, stock news, stock screening, academic report drafting, summary checking, idea notes, mindset research, personal tracking and HR-style portfolio-site review",
+        "Required each agent to receive complete inputs before starting (time period, market scope, output path) so the AI never has to guess",
+        "Wrote a standard instruction set (SKILL.md) for academic reports in 6 steps: confirm scope → ask every question → research primary sources in several rounds → draft → export Word and PDF (TH Sarabun 16, APA 7) → two-stage check",
+        "Built in a quality gate: summaries go to a checker agent (cosa) that compares them with the source files for facts and completeness, without the writer's own opinion attached so the check stays unbiased",
+        "Used it on real work such as coursework and stock research, then refined the instructions wherever the output missed"
+      ],
+      "outcome": "In daily use and still improving: a team of agents and reusable instruction sets that cut repeat prompting and keep outputs in the same format every time.",
+      "takeaway": "The same skill as writing an SOP or a work manual: break work into steps, define the deliverable and build in a quality check. It applies to recurring reports, documentation and repeat team work.",
+      "metrics": [
+        {
+          "value": "4 stages",
+          "label": "Work path: research, summarize, draft, check"
+        },
+        {
+          "value": "6 steps",
+          "label": "standard process for academic reports"
+        },
+        {
+          "value": "2 checks",
+          "label": "summary review: facts and completeness"
+        },
+        {
+          "value": "2 files",
+          "label": "report output: Word + PDF"
+        }
+      ],
+      "challenges": [
+        {
+          "problem": "Prompting from scratch every time gave a different result each time",
+          "fix": "Put the steps, required inputs and output format into one instruction set so every run follows the same structure"
+        },
+        {
+          "problem": "AI summaries can be wrong or incomplete in ways the writer does not notice",
+          "fix": "Added a separate checker agent that judges only from the source files and reports every failed point in full"
+        }
+      ]
+    },
+    "ai-training": {
+      "title": "Workplace AI Training Manual (Simulated Program)",
+      "tagline": "A simulated program training 150 employees to use Claude and Perplexity at work, where I wrote the entire 45-page manual",
+      "period": "Mar–Apr 2026",
+      "highlight": {
+        "value": "45 pages",
+        "label": "AI training manual written solo (team of 8)"
+      },
+      "facts": [
+        "Group project of 8 · wrote the whole 45-page, 3-chapter manual solo",
+        "Simulated program: 2 days, 150 participants from 4 departments (strategy & marketing, R&D, creative communications, HR)",
+        "Covers Claude and Perplexity"
+      ],
+      "context": "The brief was a simulated training program, “AI-Driven Success”, to help employees use AI for productivity. The team split the work into a proposal, the training manual and pre/post tests.",
+      "role": "Wrote the entire training manual alone, the heaviest part of the project.",
+      "process": [
+        "Chapter 1: when to use Claude versus Perplexity, plus data-security policy and AI ethics and law in Thailand",
+        "Taught structured prompting: Role, Context, Task, Constraints and Format, with ready-to-use prompts for each department",
+        "Chapter 2: AI use cases for each of the 4 participating departments",
+        "Chapter 3: checking for AI hallucinations, chain-of-thought prompting and setting up an AI center of excellence"
+      ],
+      "outcome": "Completed: a 45-page, 3-chapter manual used alongside the team’s proposal and pre/post tests.",
+      "takeaway": "Writing training material that people new to AI can follow, tailored to each department. Useful for training, people development and internal documentation work."
+    }
+  },
+  "research": {
+    "title": "WhaleGrowUp: Real Screens and a Worked Example",
+    "subtitle": "Real screenshots from the site I designed, plus a two-stock reading to show how I think. Not investment advice.",
+    "disclaimer": "An educational sample page. Not real-time data and not investment advice.",
+    "wgTitle": "The real system",
+    "wgSubtitle": "Pick a topic to see the screenshot",
+    "screenshotAlt": "Screenshot of the WhaleGrowUp web app",
+    "openSite": "Open WhaleGrowUp",
+    "features": {
+      "indices": {
+        "title": "Market overview",
+        "desc": "5 major indices, Bitcoin, gold, the biggest movers and key events for the next 7 days on one page (this screenshot filters to market cap $2B and up, so it shows 1,980 stocks; the whole system has 3,700+)"
+      },
+      "ema": {
+        "title": "Charts & EMA lines",
+        "desc": "Candlestick charts with 3 EMA lines in 3 presets (9/21/55, 20/50/200, 50/100/200) to see whether price is above or below the main trend"
+      },
+      "sr": {
+        "title": "Support & resistance",
+        "desc": "A one-year table of key support and resistance levels from price turning points, showing the % distance from today’s price and how many times price has bounced off each level"
+      },
+      "gap": {
+        "title": "Analyst views",
+        "desc": "Wall Street ratings and the mean, high and low price targets compared with the current price in % (upside / downside)"
+      },
+      "calendar": {
+        "title": "Economic & earnings calendar",
+        "desc": "Economic releases and earnings dates converted to Thai time, with an importance level"
+      }
+    },
+    "source": "Source: screenshots and figures from WhaleGrowUp · close on Friday 18 Dec 2026 · price target = analyst mean (Yahoo Finance)",
+    "sampleTitle": "Worked example: two stocks, two pictures",
+    "sampleHint": "Data from WhaleGrowUp on the same day as the screenshots",
+    "read": "What the data says",
+    "bull": "Positives",
+    "bear": "Watch out for",
+    "price": "Close",
+    "target": "Mean analyst target",
+    "gapLabel": "Gap to target",
+    "compare": "What the comparison shows: analysts are positive on both, yet the gap to target differs widely (about 40% for GOOG versus about 4% for AAPL) and the price trends point opposite ways, so several data points have to be read together, not the rating alone."
+  },
+  "experience": {
+    "title": "Experience & Education",
+    "subtitle": "A business-administration foundation alongside real front-line customer service",
+    "educationTitle": "Education",
+    "degree": "Bachelor of Business Administration (BBA), Year 3",
+    "school": "Mahidol University, Kanchanaburi Campus",
+    "period": "2024 – Present",
+    "gpaLabel": "Cumulative GPA",
+    "coursesTitle": "Relevant coursework",
+    "workTitle": "Frontline customer service",
+    "jobs": [
+      {
+        "role": "Daily part-time staff (shifts via the Daywork and TEMP apps)",
+        "org": "Retail and restaurants such as Index Living Mall, Bonchon and MK Restaurants",
+        "period": "2025–2026",
+        "desc": "200+ hours worked, joining a new team each shift and adapting to each store’s different procedures"
+      },
+      {
+        "role": "Front-of-house and general assistant (school breaks and holidays)",
+        "org": "A relative’s restaurant with 15–20 tables",
+        "period": "2021–2026",
+        "desc": "Prioritized tasks during rush hours, logged orders to cut mistakes, counted ingredients and drinks, and moved the service point away from an unsuitable area based on customer feedback"
+      }
+    ],
+    "skillsTitle": "Skills Matrix",
+    "skills": [
+      {
+        "title": "Business analysis",
+        "items": [
+          "Market analysis and selection (PESTEL, Five Forces, Market Attractiveness)",
+          "Marketing plans with the 4Ps and KPIs",
+          "Supply-chain and cost analysis",
+          "Project management and evaluation"
+        ]
+      },
+      {
+        "title": "Data & office tools",
+        "items": [
+          "Microsoft Excel: IF, SUMIFS, COUNTIFS, VLOOKUP, PivotTable",
+          "Word, PowerPoint, Canva, Google Workspace",
+          "ERP (basics from coursework)",
+          "Reading company filings (SEC 10-K) and basic price charts"
+        ]
+      },
+      {
+        "title": "AI & digital tools",
+        "items": [
+          "Designing AI agents and standard instructions (Claude Code)",
+          "Gemini, Antigravity and NotebookLM for research and summaries",
+          "Building a working site with AI writing the code",
+          "Writing workplace AI training material"
+        ]
+      },
+      {
+        "title": "Languages & people skills",
+        "items": [
+          "Thai: native",
+          "English: upper-intermediate (passed Upper Intermediate English, Mahidol University)",
+          "Leading and coordinating teams (team lead of 7)",
+          "Customer service and on-the-spot problem solving"
+        ]
+      }
+    ]
+  },
+  "contact": {
+    "title": "Contact",
+    "subtitle": "Happy to talk about internship opportunities. Email is the best way to reach me.",
+    "copyEmail": "Copy email",
+    "copied": "Email copied",
+    "copyFailed": "Couldn't copy. Please copy it manually.",
+    "resumeTh": "Resume (TH)",
+    "resumeEn": "Resume (EN)",
+    "backToTop": "Back to top",
+    "sendEmail": "Send an email",
+    "mailSubject": "Hello from your portfolio site"
+  },
+  "footer": {
+    "note": "All stock content on this site is an educational sample, not investment advice.",
+    "updated": "Last updated Dec 2026"
+  },
+  "ph": {
+    "date": "[Add latest data date]",
+    "number": "[Add real figure]",
+    "fill": "[Add real data]"
+  }
+}
