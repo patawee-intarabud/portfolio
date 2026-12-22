@@ -73,7 +73,7 @@ export const projects: Project[] = [
     featured: true,
     status: 'done',
     date: '2026-12',
-    tools: ['Canva'],
+    tools: ['Canva', 'Claude AI', 'Gemini', 'Microsoft Word'],
     frameworks: ['PESTEL', 'Five Forces', 'Market Attractiveness Matrix', 'Penetration Pricing', 'Price Escalation', 'KPI'],
     coverImage: 'assets/projects/moshi-moshi/market-matrix.jpg',
     gallery: img('moshi-moshi', 'company.jpg', 'market-matrix.jpg', 'marketing-mix.jpg', 'launch-plan.jpg'),
