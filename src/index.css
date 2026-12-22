@@ -141,6 +141,10 @@
   @page {
     margin: 14mm;
   }
+  /* กันการ์ดพิมพ์ออกมาจาง ถ้าแอนิเมชันยังเล่นไม่จบ */
+  .anim-fade-up {
+    animation: none !important;
+  }
   .reveal-hidden {
     opacity: 1 !important;
     transform: none !important;

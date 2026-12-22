@@ -85,7 +85,7 @@ export function Contact() {
       </Section>
 
       <footer className="border-t border-line bg-white">
-        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-5 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between sm:px-8">
+        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-5 py-8 text-sm text-muted sm:flex-row sm:items-center sm:justify-between sm:pl-8 sm:pr-20 xl:pr-8">
           <div>
             <p className="font-semibold text-navy">
               © 2026 {lang === 'th' ? `${PROFILE.nameTh} · ${PROFILE.logoName}` : PROFILE.nameEn}

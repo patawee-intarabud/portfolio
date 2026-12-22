@@ -217,7 +217,7 @@ export function ProjectModal({
                 {extra.metrics && extra.metrics.length > 0 && (
                   <div className="mt-4">
                     <p className="text-xs font-semibold uppercase tracking-wide text-muted">{t.story.metrics}</p>
-                    <dl className="mt-2 grid grid-cols-2 gap-2 lg:grid-cols-4">
+                    <dl className="mt-2 grid grid-cols-1 gap-2 min-[360px]:grid-cols-2 lg:grid-cols-4">
                       {extra.metrics.map((m) => (
                         <div key={m.label} className="rounded-xl border border-line bg-white px-3 py-3">
                           <dt className="sr-only">{m.label}</dt>
